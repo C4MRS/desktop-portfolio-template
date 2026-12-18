@@ -1,0 +1,240 @@
+{
+	"schemaVersion": 1,
+	"profile": {
+		"name": "John Doe",
+		"role": "Full Stack Software Developer",
+		"bio": "I build accessible web applications and the APIs behind them. My recent work includes a desktop-style portfolio and a shared task board. I also mentor junior developers and contribute to open-source projects.",
+		"location": "San Francisco, CA"
+	},
+	"contact": {
+		"email": "john.doe@example.com",
+		"websiteUrl": "https://example.com"
+	},
+	"resumePath": "/documents/resume.pdf",
+	"github": {
+		"loadProjects": false,
+		"username": "",
+		"excludedRepositories": []
+	},
+	"skills": [
+		{
+			"id": "typescript",
+			"name": "TypeScript",
+			"category": "Programming Languages"
+		},
+		{
+			"id": "javascript",
+			"name": "JavaScript",
+			"category": "Programming Languages"
+		},
+		{
+			"id": "python",
+			"name": "Python",
+			"category": "Programming Languages"
+		},
+		{
+			"id": "java",
+			"name": "Java",
+			"category": "Programming Languages"
+		},
+		{
+			"id": "react",
+			"name": "React",
+			"category": "Frontend Development"
+		},
+		{
+			"id": "nextjs",
+			"name": "Next.js",
+			"category": "Frontend Development"
+		},
+		{
+			"id": "tailwind",
+			"name": "Tailwind CSS",
+			"category": "Frontend Development"
+		},
+		{
+			"id": "html",
+			"name": "HTML5",
+			"category": "Frontend Development"
+		},
+		{
+			"id": "css",
+			"name": "CSS3",
+			"category": "Frontend Development"
+		},
+		{
+			"id": "nodejs",
+			"name": "Node.js",
+			"category": "Backend Development"
+		},
+		{
+			"id": "express",
+			"name": "Express.js",
+			"category": "Backend Development"
+		},
+		{
+			"id": "rest",
+			"name": "REST APIs",
+			"category": "Backend Development"
+		},
+		{
+			"id": "postgresql",
+			"name": "PostgreSQL",
+			"category": "Databases"
+		},
+		{
+			"id": "mongodb",
+			"name": "MongoDB",
+			"category": "Databases"
+		},
+		{
+			"id": "redis",
+			"name": "Redis",
+			"category": "Databases"
+		},
+		{
+			"id": "git",
+			"name": "Git",
+			"category": "Tools & DevOps"
+		},
+		{
+			"id": "docker",
+			"name": "Docker",
+			"category": "Tools & DevOps"
+		},
+		{
+			"id": "github-actions",
+			"name": "GitHub Actions",
+			"category": "Tools & DevOps"
+		},
+		{
+			"id": "linux",
+			"name": "Linux",
+			"category": "Tools & DevOps"
+		}
+	],
+	"experience": [
+		{
+			"id": "experience-1",
+			"role": "Senior Full Stack Developer",
+			"company": "Acme Technologies",
+			"location": "San Francisco, CA",
+			"startDate": "2023",
+			"description": "Lead the development of scalable web applications using React, Next.js, and Node.js. Collaborate with cross-functional teams to design new features, improve application performance, and maintain high code quality. Mentor junior developers and contribute to technical architecture decisions.",
+			"technologies": [
+				"React",
+				"Next.js",
+				"TypeScript",
+				"Node.js",
+				"PostgreSQL"
+			]
+		},
+		{
+			"id": "experience-2",
+			"role": "Frontend Developer",
+			"company": "PixelCraft Studio",
+			"location": "Remote",
+			"startDate": "2021",
+			"endDate": "2023",
+			"description": "Developed responsive and accessible user interfaces for web applications. Worked closely with designers to translate product requirements into reusable components and optimized frontend performance across devices.",
+			"technologies": [
+				"React",
+				"JavaScript",
+				"Tailwind CSS",
+				"HTML5",
+				"CSS3"
+			]
+		},
+		{
+			"id": "experience-3",
+			"role": "Junior Software Developer",
+			"company": "BrightCode Solutions",
+			"location": "Austin, TX",
+			"startDate": "2020",
+			"endDate": "2021",
+			"description": "Contributed to the development and maintenance of internal web applications. Implemented new features, fixed bugs, wrote unit tests, and collaborated with senior engineers through code reviews.",
+			"technologies": [
+				"JavaScript",
+				"Node.js",
+				"Express.js",
+				"MongoDB"
+			]
+		}
+	],
+	"education": [
+		{
+			"id": "education-1",
+			"institution": "University of California, Berkeley",
+			"degree": "Bachelor of Science",
+			"field": "Computer Science",
+			"startDate": "2016",
+			"endDate": "2020",
+			"description": "Studied software engineering, algorithms, data structures, databases, computer networks, and distributed systems. Completed academic projects focused on web development and software architecture."
+		},
+		{
+			"id": "education-2",
+			"institution": "Open Learning Academy",
+			"degree": "Professional Certificate",
+			"field": "Cloud Computing & DevOps",
+			"startDate": "2022",
+			"endDate": "2022",
+			"description": "Completed a professional training program covering cloud infrastructure, containerization, continuous integration, continuous delivery, and modern deployment workflows."
+		}
+	],
+	"projects": [
+		{
+			"id": "portfolio-os",
+			"name": "PortfolioOS",
+			"description": "An interactive desktop-inspired developer portfolio.",
+			"longDescription": "PortfolioOS is an open-source developer portfolio that recreates a desktop operating system experience in the browser. It features draggable windows, a file explorer, an integrated PDF reader, portfolio applications, and a modular architecture designed for customization.",
+			"technologies": [
+				"Next.js",
+				"React",
+				"TypeScript",
+				"Tailwind CSS"
+			],
+			"featured": true,
+			"stars": 42
+		},
+		{
+			"id": "taskflow",
+			"name": "TaskFlow",
+			"description": "A collaborative task management platform for modern teams.",
+			"longDescription": "TaskFlow helps teams organize projects, assign tasks, track progress, and collaborate in real time. The application includes customizable boards, task priorities, activity tracking, and a responsive dashboard.",
+			"technologies": [
+				"React",
+				"Node.js",
+				"PostgreSQL",
+				"TypeScript"
+			],
+			"featured": true,
+			"stars": 128
+		},
+		{
+			"id": "weatherly",
+			"name": "Weatherly",
+			"description": "A modern weather dashboard with location-based forecasts.",
+			"longDescription": "Weatherly provides a clean interface for exploring current weather conditions, hourly forecasts, and multi-day predictions. It features location search, responsive charts, and customizable dashboard widgets.",
+			"technologies": [
+				"Next.js",
+				"TypeScript",
+				"Tailwind CSS"
+			],
+			"featured": false,
+			"stars": 36
+		},
+		{
+			"id": "devnotes",
+			"name": "DevNotes",
+			"description": "A Markdown-based knowledge management application for developers.",
+			"longDescription": "DevNotes is a lightweight knowledge management tool designed for developers. It supports Markdown editing, searchable notes, code snippets, tags, and an organized workspace for technical documentation.",
+			"technologies": [
+				"React",
+				"Express.js",
+				"MongoDB"
+			],
+			"featured": false,
+			"stars": 21
+		}
+	]
+}

@@ -1,0 +1,51 @@
+{
+	"name": "portfolio-os",
+	"version": "0.1.0",
+	"private": true,
+	"description": "A desktop-style portfolio with an interactive terminal and optional live GitHub projects.",
+	"license": "MIT",
+	"scripts": {
+		"setup": "node scripts/setup-portfolio.mjs",
+		"validate:portfolio": "node scripts/validate-portfolio.mjs",
+		"predev": "npm run validate:portfolio",
+		"dev": "next dev",
+		"prebuild": "npm run validate:portfolio",
+		"build": "next build",
+		"prestart": "node scripts/prepare-standalone.mjs",
+		"start": "node .next/standalone/server.js",
+		"lint": "eslint",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run"
+	},
+	"dependencies": {
+		"@xterm/addon-fit": "^0.11.0",
+		"@xterm/addon-web-links": "^0.12.0",
+		"@xterm/xterm": "^6.0.0",
+		"lucide-react": "^1.64.0",
+		"motion": "^14.7.1",
+		"next": "16.5.3",
+		"react": "19.3.0",
+		"react-dom": "19.3.0",
+		"react-pdf": "^11.0.0",
+		"react-rnd": "^10.5.3",
+		"zustand": "^5.0.16"
+	},
+	"devDependencies": {
+		"@tailwindcss/turbopack": "^4",
+		"@testing-library/jest-dom": "^7.0.1",
+		"@testing-library/react": "^16.3.3",
+		"@types/node": "^24.19.2",
+		"@types/react": "^19",
+		"@types/react-dom": "^19",
+		"eslint": "^9",
+		"eslint-config-next": "16.5.3",
+		"jsdom": "^29.1.1",
+		"prettier": "^3.9.10",
+		"prettier-plugin-tailwindcss": "^0.8.1",
+		"tailwindcss": "^4",
+		"typescript": "^5",
+		"vite-tsconfig-paths": "^6.1.1",
+		"vitest": "^5.0.5",
+		"zod": "^4.6.7"
+	}
+}

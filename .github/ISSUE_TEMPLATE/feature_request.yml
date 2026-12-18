@@ -1,0 +1,15 @@
+name: Feature request
+description: Suggest an improvement for portfolio authors or visitors.
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Explain who would benefit and what makes the task difficult today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How would you like it to work?
+      description: A small example using fictional data is welcome.

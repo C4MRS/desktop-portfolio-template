@@ -1,0 +1,24 @@
+name: Bug report
+description: Explain how to reproduce a problem in PortfolioOS.
+body:
+  - type: markdown
+    attributes:
+      value: Use fictional data and remove personal information from screenshots and logs. For vulnerabilities, follow SECURITY.md.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Can you reproduce the issue with the demo? Include any changes needed to trigger it.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the commit, browser and device, or Node.js version and deployment method when relevant.

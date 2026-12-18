@@ -1,0 +1,18 @@
+# Only the application, its dependencies and public portfolio assets enter the build.
+**
+!app/
+!app/**
+!public/
+!public/**
+!scripts/
+!scripts/**
+!package.json
+!package-lock.json
+!tsconfig.json
+!next.config.ts
+!portfolio.json
+**/.env*
+**/.npmrc
+**/*.pem
+**/*.key
+**/.DS_Store
